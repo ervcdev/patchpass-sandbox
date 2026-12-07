@@ -1,0 +1,11 @@
+version: 1
+mode: observe
+trusted_owners: []
+trusted_agents: []
+blocked_owners: []
+strikes:
+  review_at: 1
+  block_at: 1
+  block_window_days: 90
+  block_min_repos: 1
+  expire_days: 180
